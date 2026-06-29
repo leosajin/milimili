@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Маленький сюрприз</title>
+    <meta name="language" content="ru-RU">
+    <meta name="title" content="Маленький сюрприз">
+    <meta name="description" content="Небольшой романтический сюрприз с вопросником и анимацией.">
+    <link rel="icon" type="image/png" href="heart.png">
+    <link rel="stylesheet" href="love.css">
+</head>
+<body>
+    <div class="bg-hearts" aria-hidden="true">
+        <span>❤</span><span>♡</span><span>❤</span><span>♥</span><span>♡</span><span>❤</span>
+        <span>♥</span><span>♡</span><span>❤</span><span>♥</span><span>♡</span><span>❤</span>
+        <span>♡</span><span>♥</span><span>❤</span><span>♡</span>
+    </div>
+
+    <audio loop id="audios" preload="auto">
+        <source src="1.mp3" type="audio/mpeg">
+    </audio>
+
+    <main class="app">
+        <section class="intro-screen" id="introScreen" aria-label="Вопросник">
+            <div class="intro-card" id="introCard">
+                <div class="intro-badge">секретная миссия до маленького сюрприза</div>
+
+                <div class="intro-progress" aria-label="Прогресс">
+                    <div class="progress-line" aria-hidden="true">
+                        <span class="progress-fill" id="progressFill"></span>
+                    </div>
+                </div>
+
+                <h1 id="questionTitle">Привет :)</h1>
+                <p id="questionText">Перед тем как открыть сюрприз, нужно пройти мини-проверку.</p>
+
+                <div class="answer-row" id="answerRow"></div>
+            </div>
+        </section>
+
+        <section class="animation-screen" id="animationScreen" aria-label="Анимация">
+            <div class="animation-frame" id="animationFrame">
+                <div class="animation-note">твой маленький финал ❤️</div>
+
+                <div class="stage-viewport" id="stageViewport">
+                    <div class="stage-scale" id="stageScale" onselectstart="return false;" unselectable="on">
+                        <div class="container">
+                            <div class="body_left">
+                                <img src="biubiubiu_once_slow.gif" alt="" ondragstart="return false;">
+                            </div>
+
+                            <div class="body_center love">
+                                <div class="block">
+                                    <div class="div1"></div>
+                                    <div class="div2"></div>
+                                    <div class="div3"></div>
+                                    <div class="div4"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="love-message" id="loveMessage" aria-live="polite">
+                    <span>Я тебя люблю</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="love.js"></script>
+</body>
+</html>
